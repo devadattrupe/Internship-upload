@@ -1,0 +1,4 @@
+body { font-family: system-ui, sans-serif; padding: 20px; background: #f8fafc; }
+.app { max-width: 600px; margin: auto; }
+button { padding: 10px 14px; font-size: 16px; }
+.joke { margin-top: 16px; font-size: 18px; }

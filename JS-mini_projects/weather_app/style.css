@@ -1,0 +1,6 @@
+* { box-sizing: border-box; }
+body { font-family: system-ui, sans-serif; padding: 20px; background: #f8fafc; }
+.app { max-width: 420px; margin: auto; }
+input, button { padding: 10px; font-size: 16px; }
+button { margin-left: 6px; }
+.card { margin-top: 14px; padding: 12px; border: 1px solid #e5e7eb; border-radius: 8px; background: white; }
